@@ -33,7 +33,7 @@ Lovastatin
    _Entry.Generated_software_ID          .
    _Entry.Generated_software_label       .
    _Entry.Generated_date                 .
-   _Entry.DOI                            10.12018/BMSE001335
+   _Entry.DOI                            10.13018/BMSE001335
    _Entry.UUID                           .
    _Entry.Related_coordinate_file_name   .
    _Entry.Details                        .
@@ -136,7 +136,7 @@ save_entry_citation
    _Citation.CAS_abstract_code            .
    _Citation.MEDLINE_UI_code              .
    _Citation.PubMed_ID                    .
-   _Citation.DOI                          10.12018/BMSE001335
+   _Citation.DOI                          10.13018/BMSE001335
    _Citation.Full_citation                .
    _Citation.Title
 ;

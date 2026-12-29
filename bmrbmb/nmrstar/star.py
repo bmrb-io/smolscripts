@@ -39,9 +39,9 @@ from . import DATASET_MASK, DATASET_DIR, PEAKFILE_DIR, SPECTRA_DIR
 #
 class StarMaker( object ) :
 
-    # our DOI: 10.12018/BMSE12345
+    # our DOI: 10.13018/BMSE12345
     #
-    DOI = "10.12018/%s"
+    DOI = "10.13018/%s"
 
     #
     #
